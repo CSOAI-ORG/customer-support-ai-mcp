@@ -8,7 +8,7 @@ escalation detection, and FAQ generation.
 
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import time
 from datetime import datetime, timezone
